@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "6.2.1"
+  version: "6.4.0"
 
 package:
   name: pyscipopt
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://github.com/scipopt/PySCIPOpt/archive/v${{ version }}.tar.gz
-  sha256: 9c511bd3dc6767f08c430c3be18af9e900d5bc939d9d1b44379dd0f760da167e
+  sha256: 59a05d322ac22445c11a03dab98b3ec3f3a2d7290217c80444cf60da4e2c09f5
 
 build:
-  number: 1
+  number: 0
   script: >-
     "${{ PYTHON }}" -m pip install --no-deps --no-build-isolation .
 
