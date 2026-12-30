@@ -23,7 +23,7 @@ requirements:
         - python
         - cross-python_${{ target_platform }}
         - cython >=3
-        - numpy
+        - numpy >= 1.16
     - ${{ compiler('c') }}
     - ${{ stdlib("c") }}
     - ${{ compiler('cxx') }}
@@ -35,8 +35,9 @@ requirements:
     - numpy
     - setuptools
   run:
+    - ${{ pin_compatible("scip", upper_bound="x.x") }}
     - python
-    - numpy >=1.16.0
+    - numpy >=1.16
 
 tests:
   - python:
